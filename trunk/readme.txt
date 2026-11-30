@@ -105,6 +105,9 @@ Caching systems may delay visible changes. Clear your site cache and browser cac
 
 The plugin is designed to work alongside standard WordPress caching plugins and CDN services.
 
+== Contributing ==
+Found a bug, have a feature idea, or want to contribute? Visit the [PicVeda Optimizer GitHub repository](https://github.com/mdsabir07/picveda-optimizer) or open a topic in the [WordPress.org support forum](https://wordpress.org/support/plugin/picveda-optimizer/).
+
 == Screenshots ==
 
 1. Main PicVeda Optimizer settings dashboard
