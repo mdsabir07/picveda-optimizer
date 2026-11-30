@@ -1,0 +1,18 @@
+# Version Control (SVN)
+.svn/
+
+# macOS System Files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs & Archives
+*.log
+*.zip

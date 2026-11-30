@@ -1,0 +1,101 @@
+# Copyright (C) 2024 msitheme
+# This file is distributed under the same license as the PicVeda Optimizer plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: PicVeda Optimizer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/picveda-optimizer\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2024-05-20T12:00:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.8.1\n"
+"X-Domain: picveda-optimizer\n"
+
+#: admin/class-admin.php:24
+#: admin/class-admin.php:25
+#: admin/settings-page.php:13
+msgid "PicVeda Optimizer"
+msgstr ""
+
+#: admin/settings-page.php:22
+msgid "Auto Image Optimization"
+msgstr ""
+
+#: admin/settings-page.php:27
+msgid "Automatically optimize images when uploaded."
+msgstr ""
+
+#: admin/settings-page.php:33
+msgid "WebP Conversion"
+msgstr ""
+
+#: admin/settings-page.php:38
+msgid "Convert images to WebP for faster loading."
+msgstr ""
+
+#: admin/settings-page.php
+msgid "Lazy Loading"
+msgstr ""
+
+#: admin/settings-page.php
+msgid "Use native browser lazy loading for images after the first image in post content and widgets. The first image remains unchanged to avoid delaying a likely above-the-fold image; WordPress continues to apply its own defaults to generated images."
+msgstr ""
+
+#: admin/settings-page.php:44
+msgid "Skip Images (WebP Conversion)"
+msgstr ""
+
+#: admin/settings-page.php:50
+msgid "Enter image file names (one per line). These images will be skipped during WebP conversion."
+msgstr ""
+
+#: admin/settings-page.php:56
+msgid "SEO Automation"
+msgstr ""
+
+#: admin/settings-page.php:61
+msgid "Auto-generate Context-Aware ALT text using Post Titles for better ranking."
+msgstr ""
+
+#: admin/settings-page.php:68
+msgid "Save Settings"
+msgstr ""
+
+#: admin/settings-page.php:74
+msgid "Bulk Optimization"
+msgstr ""
+
+#: admin/settings-page.php:76
+msgid "Optimize all existing images in your media library."
+msgstr ""
+
+#: admin/settings-page.php:79
+msgid "Start Bulk Optimization"
+msgstr ""
+
+#: admin/settings-page.php:83
+msgid "Note:"
+msgstr ""
+
+#: admin/settings-page.php:83
+msgid "If you do not see the optimized images immediately on your website, please clear your website cache or perform a hard refresh (Ctrl + Shift + R) in your browser."
+msgstr ""
+
+#: includes/class-bulk-processor.php:35
+msgid "Invalid nonce"
+msgstr ""
+
+#: includes/class-bulk-processor.php:39
+msgid "Unauthorized access"
+msgstr ""
+
+#: includes/class-bulk-processor.php:49
+msgid "All images optimized successfully"
+msgstr ""
+
+#: includes/class-bulk-processor.php:74
+msgid "Batch processed successfully"
+msgstr ""
